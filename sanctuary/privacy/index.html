@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Sanctuary: Private Journal</title>
+<meta name="description" content="Privacy policy for Sanctuary, a private, on-device Android journaling app. Your journal stays on your phone: no accounts, no servers, no data collection.">
+<link rel="canonical" href="https://sanctuary-private-apps.com/sanctuary/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Legacy Digital Labs">
+<meta property="og:title" content="Privacy Policy — Sanctuary: Private Journal">
+<meta property="og:description" content="Privacy policy for Sanctuary, a private, on-device Android journaling app. Your journal stays on your phone: no accounts, no servers, no data collection.">
+<meta property="og:url" content="https://sanctuary-private-apps.com/sanctuary/privacy/">
+<meta property="og:image" content="https://sanctuary-private-apps.com/assets/share-sanctuary.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Sanctuary logo, a seedling above a horizon. A private, offline journal for Android">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="stylesheet" href="../../assets/style.css?v=5">
+<style>
+  /* Only what this page alone needs; the rest is the shared stylesheet. */
+  :root { --maxw: 46rem; }
+  main { padding: 0; }
+  .wrap { padding: 2rem 1.25rem 4rem; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+  h1 { margin-bottom: .5rem; }
+  h2 { margin: 2.5rem 0 .75rem; }
+  .dates { color: var(--ink-soft); font-size: .95rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .5rem 0; }
+  code { background: var(--low); border-radius: 2px; padding: .05em .4em; font-size: .9em; font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+  .table-scroll { overflow-x: auto; margin: 1rem 0; border: 1px solid var(--border); border-radius: var(--card); background: var(--surface); }
+  .table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  table { border-collapse: collapse; width: 100%; min-width: 32rem; font-size: 1rem; }
+  th, td { text-align: left; vertical-align: top; padding: .75rem 1rem; }
+  tr + tr td, tbody td { border-top: 1px solid var(--border); }
+  th { font-weight: 600; }
+  hr { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+  footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--ink-soft); font-size: .9rem; display: grid; gap: .5rem; }
+  footer a { color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+  <nav aria-label="Site" style="margin:0 0 1.5rem;font-size:.9rem"><a href="../../">&larr; Legacy Digital Labs</a> &middot; <a href="../">Sanctuary</a></nav>
+  <main id="main" tabindex="-1">
+  <header>
+    <h1>Privacy Policy — Sanctuary: Private Journal</h1>
+    <p class="dates"><strong>Effective date:</strong> 20 August 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 21 December 2026</p>
+    <p class="lede">Sanctuary is a private, on-device journaling app for Android. This policy explains what Sanctuary does and does not do with your information.</p>
+    <div class="promise">The short version: <strong>your journal stays on your phone.</strong> Sanctuary has no servers, no account, and no ability to send your entries anywhere.</div>
+  </header>
+
+  <h2>1. Who we are</h2>
+  <p>Sanctuary (&ldquo;the app&rdquo;, &ldquo;we&rdquo;) is published by Legacy Digital Labs, a brand of Legacy Business Investments LLC. If you have any question about this policy or your privacy, contact us at <strong><a href="mailto:legacybusiness25@gmail.com">legacybusiness25@gmail.com</a></strong>.</p>
+
+  <hr>
+
+  <h2>2. The core promise: no data collection, no transmission</h2>
+  <p>Sanctuary does <strong>not</strong> collect, transmit, sell, or share any personal information. Specifically:</p>
+  <ul>
+    <li><strong>No account and no sign-in.</strong> You do not create an account or give us your name, email, or phone number to use the app.</li>
+    <li><strong>No analytics, no trackers, no advertising.</strong> The app contains no analytics SDK, no advertising SDK, and no third-party tracking of any kind.</li>
+    <li><strong>No networking capability.</strong> The app does <strong>not</strong> request the Android <code>INTERNET</code> permission. On Android, an app without that permission cannot open a network connection, so your journal content physically cannot leave your device through the app. (The app does read <code>ACCESS_NETWORK_STATE</code>, which can only <em>check</em> whether connectivity exists — it cannot send or receive any data.)</li>
+  </ul>
+  <p>Because there is no collection and no transmission, there is no data for us to access, retain, or disclose. The only thing we ever receive is an email you choose to send yourself, from your own email app (see &sect;10).</p>
+
+  <hr>
+
+  <h2>3. What you create stays on your device</h2>
+  <p>Everything you put into Sanctuary is stored <strong>locally in the app&rsquo;s private storage</strong> on your device:</p>
+  <ul>
+    <li><strong>Journal entries</strong> (text, moods, tags, dates, and any doodle you draw) are stored in a local database that is <strong>encrypted at rest</strong> using SQLCipher. The database key is kept in an encrypted settings file whose own key is held in Android&rsquo;s hardware-backed Keystore.</li>
+    <li><strong>Journals, covers, chapters, plans, and stickers</strong>: each journal&rsquo;s name, type, page template, cover color, icon and subtitle, a cover photo or doodle if you add one, the chapters you name and any recap you keep, Planner to-dos/events/notes, your custom stickers (&ldquo;My stickers&rdquo;), and the look and contents you save for a Keepsake. They are kept in the same encrypted database.</li>
+    <li><strong>Photos</strong> you attach to an entry (including any original kept before an in-app photo edit) are copied into the app&rsquo;s private storage, <strong>encrypted at rest</strong> (AES-256-GCM), and are not shared with other apps. The photo key is separate from the database key and is kept the same way.</li>
+    <li><strong>Settings</strong> (theme, font, app-lock configuration, and similar preferences) are stored locally, in the same encrypted settings file. If <strong>Recent searches</strong> is on, your last 5 searches are kept there too; they are never part of a backup, and turning Recent searches off deletes them. If you turn on Automatic backup, its password and the folder you chose are kept there too (see &sect;8). Each journal&rsquo;s garden totals (the most words and glimmers it has held, so its garden never shrinks) are kept there as well, and are removed when you delete that journal.</li>
+    <li><strong>Crash log.</strong> If Sanctuary stops unexpectedly, it writes a short report to a file in its private storage. This one file is not encrypted, because it has to work even when the database doesn&rsquo;t, so it holds only technical details: the time of the crash, where in Sanctuary&rsquo;s code it happened (class and method names and line numbers), the type of error, your app and Android versions, and your phone&rsquo;s maker and model. It holds none of your entries or photos, and it leaves out error messages, because a message can quote the data that caused it. It stays on your phone unless you choose to send it (see &sect;10).</li>
+  </ul>
+  <p>When you delete an entry, it moves to Recently deleted, where it stays on your device for 30 days so you can restore it, and is then removed along with its photos. You can also remove it straight away from Recently deleted. One exception: before an update changes how the journal is stored, Sanctuary saves an encrypted copy of its database in its private storage, so it can recover if the update fails. It keeps the two latest copies, so the text of a deleted entry can stay inside one until later updates replace it or you uninstall the app. All of this data is removed when you uninstall the app. Sanctuary sets <code>allowBackup=&quot;false&quot;</code> and excludes all of its data from Android&rsquo;s backup rules, so your journal is not included in Android&rsquo;s automatic cloud backup and is not copied when you transfer to a new phone. To move your journal to a new phone, export a backup in the app and import it on the new phone (see &sect;8).</p>
+  <p><strong>Widgets.</strong> The Recent entries and Echoes Today widgets (Pro) show short excerpts of your entries on your home screen, where anyone using your unlocked phone can see them, and your home-screen app receives that text to draw them. While app lock is on, they hide your words unless you turn off Hide Widget Previews in Settings &rsaquo; Privacy &amp; lock.</p>
+  <p><strong>Recent apps.</strong> Android shows a small preview of each open app on its recent-apps screen. From version 2.0.3 you can turn on <strong>Hide in recent apps</strong> in Settings &rsaquo; Privacy &amp; lock, so Sanctuary&rsquo;s preview is blank. It is off unless you turn it on. On Android 12 and older it also blocks screenshots, because those versions can&rsquo;t hide the preview alone. With app lock or a locked journal on, the preview is already hidden.</p>
+  <p><strong>Your keyboard.</strong> Your keyboard is a separate app, and what you type in Sanctuary passes through it. It may learn the words you type. From version 2.0.3 you can turn on <strong>Private keyboard</strong> in Settings &rsaquo; Privacy &amp; lock, so Sanctuary asks the keyboard not to learn from what you type. It is off unless you turn it on, and some keyboards turn off their own dictation while it is on. A keyboard may ignore that request, and Sanctuary can&rsquo;t control whether it learns your words or syncs them. If that matters to you, check your keyboard&rsquo;s settings and its privacy policy.</p>
+
+  <hr>
+
+  <h2>4. Device permissions and why they are used</h2>
+  <div class="table-scroll" tabindex="0" role="region" aria-label="Device permissions and why they are used">
+    <table>
+      <thead><tr><th>Permission</th><th>Why it is used</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>Microphone</strong> (<code>RECORD_AUDIO</code>)</td>
+          <td>Optional voice-to-text dictation. Speech is transcribed <strong>on your device</strong> using Android&rsquo;s on-device speech recognizer. Audio is <strong>not recorded, not stored, and not sent</strong> anywhere. The microphone is used only while you are actively dictating, and only if you grant the permission.</td>
+        </tr>
+        <tr>
+          <td><strong>Biometric</strong> (<code>USE_BIOMETRIC</code>)</td>
+          <td>Optional app lock. If you enable it, your device&rsquo;s biometric/screen-lock is used to unlock the app. Sanctuary never sees or stores your fingerprint, face, or PIN — that is handled entirely by Android. While app lock is on, Sanctuary also blocks screenshots and screen recordings of the app and hides its preview in the recent-apps screen, so your entries can&rsquo;t be seen there without unlocking. The write button on Sanctuary&rsquo;s home-screen widgets opens a small sheet without unlocking; it can only add a new entry and never shows anything already written.</td>
+        </tr>
+        <tr>
+          <td><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>)</td>
+          <td>Optional daily reminder to write and optional Planner reminders. Off unless you turn them on, and Sanctuary asks for this permission only when you do. Reminders are notifications created on your device at the time you choose; they are not sent from a server, and they <strong>never show your journal entries or locked-journal content</strong>. If you seal a letter to your future self, Sanctuary also shows one notification on the day it opens (&ldquo;A letter from you is ready to open&rdquo;), which never shows what the letter says.</td>
+        </tr>
+        <tr>
+          <td><strong>Alarms &amp; reminders</strong> (<code>SCHEDULE_EXACT_ALARM</code>)</td>
+          <td>Optional exact timing for Planner reminders, asked once when you first set a timed reminder in a Planner journal. If you decline, reminders still arrive, possibly a few minutes late. Local only; no networking.</td>
+        </tr>
+        <tr>
+          <td><strong>Run at startup</strong> (<code>RECEIVE_BOOT_COMPLETED</code>)</td>
+          <td>Automatically re-registers the next scheduled Planner reminder after a device restart (install-time permission, no prompt). Local only; no networking.</td>
+        </tr>
+        <tr>
+          <td><strong>Billing</strong> (<code>com.android.vending.BILLING</code>)</td>
+          <td>Lets you make the optional one-time &ldquo;Lifetime Pro&rdquo; purchase through Google Play (see &sect;6).</td>
+        </tr>
+        <tr>
+          <td><strong>View network connections</strong> (<code>ACCESS_NETWORK_STATE</code>), <strong>prevent phone from sleeping</strong> (<code>WAKE_LOCK</code>) and <strong>run foreground service</strong> (<code>FOREGROUND_SERVICE</code>)</td>
+          <td>Added by WorkManager, the Android library that runs Sanctuary&rsquo;s background work, such as reminders and automatic backup. They let it check whether there is a connection, keep the phone awake while a task finishes, and run a longer task. Granted when you install, with no prompt. <strong>None of them gives internet access.</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>You can use the core journaling experience without granting the microphone, biometric, or notification permissions.</p>
+
+  <hr>
+
+  <h2>5. On-device AI features</h2>
+  <p>Some optional features (for example cleaning up text, summaries, reflection prompts, changing the tone of a passage, photo descriptions, photo sticker cut-outs, and Concept Search) use <strong>on-device artificial-intelligence models</strong>, such as Google&rsquo;s Gemini Nano via Android&rsquo;s ML Kit GenAI or a segmentation model bundled inside the app, running locally on supported devices. When you use these features, your text or photo is processed <strong>on your device</strong> and is not sent to us or to any server by the app.</p>
+  <p><strong>An honest note about the AI model itself:</strong> the on-device model is part of the Android system and is provisioned and updated by your device&rsquo;s operating system (Google Play services / AICore), not by Sanctuary. That system-level provisioning is outside the app&rsquo;s control and is governed by Google&rsquo;s own terms and privacy policy. Sanctuary itself never transmits your journal content — the &ldquo;stays on your phone&rdquo; promise above applies to everything you write and store in the app.</p>
+  <p>On devices that do not support on-device AI, these features either fall back to a simple local alternative or are unavailable, with a clear message. No feature sends your content off-device.</p>
+  <p><strong>One switch turns them all off.</strong> In Settings &rsaquo; On-device features you can turn these features off. While they are off, no on-device model reads your entries or photos, and Concept Search stops indexing. Captions and summaries already made are kept. Voice dictation isn&rsquo;t affected (it uses Android&rsquo;s own speech recognizer; see &sect;4).</p>
+
+  <hr>
+
+  <h2>6. Purchases and ratings</h2>
+  <p>Sanctuary offers a single optional <strong>one-time &ldquo;Lifetime Pro&rdquo;</strong> in-app purchase. Payments are processed entirely by <strong>Google Play Billing</strong> — Sanctuary never sees or handles your payment details. Your purchase (an entitlement attached to your Google account) is what lets Sanctuary restore Pro across your devices and reinstalls. Google&rsquo;s handling of the transaction is governed by <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>. Sanctuary stores only a local flag recording that Pro is unlocked.</p>
+  <p>Once, after you have written a few entries on different days, Sanctuary may ask Google Play to show its own rating sheet. It is asked only once, never while you are writing, and you can simply close it. Google Play draws the sheet and handles any rating or review you choose to leave, under <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>; Sanctuary never sees your rating or review, and nothing you have written is part of it.</p>
+
+  <hr>
+
+  <h2>7. Children&rsquo;s privacy</h2>
+  <p>Sanctuary does not collect personal information from anyone, including children. The app is a personal journal and is not directed at children under 13.</p>
+
+  <hr>
+
+  <h2>8. Your control over your data</h2>
+  <p>Sanctuary never sends your data off your device, so you remain in full control:</p>
+  <ul>
+    <li>Delete individual entries at any time within the app. A deleted entry waits in Recently deleted for 30 days in case you change your mind, and you can remove it sooner from there.</li>
+    <li>Export or back up your journal yourself using the app&rsquo;s backup/export features (these produce a file you choose where to save; the app does not upload it anywhere). This is also how you move your journal to a new phone: export it, then import the file on the new phone. A backup includes your entries, their doodles, and their photos, and each journal with its cover, chapters and saved Keepsake. Check a backup opens a backup only to show what it holds; nothing in it is kept or restored. A plain backup is not encrypted, so anyone who has the file can read your entries and see your photos; keep it somewhere you trust. A password-protected backup is encrypted as a whole, entries and photos alike, with the password you choose. A letter you seal to your future self stays sealed inside Sanctuary until its day, but a backup carries its text like any other entry.</li>
+    <li><strong>Automatic backup</strong> (a Pro feature, off unless you turn it on) makes a password-protected backup when you turn it on and about once a week after that, in a folder you choose. It keeps the latest three and removes only its own older automatic backups; nothing else in that folder is touched. Sanctuary reaches that folder through Android&rsquo;s folder picker, not a storage permission, and you can turn the backup off at any time.
+      <ul>
+        <li><strong>Your password.</strong> These backups run while you&rsquo;re away, so Sanctuary keeps the password you choose in its encrypted settings file (see &sect;3). It is never shown again, is not part of any backup, and is never sent anywhere. You&rsquo;ll need it to restore a backup on a new phone. If you lose it, no one can open those backups, including us.</li>
+        <li><strong>Cloud folders.</strong> Sanctuary sends nothing anywhere. But if the folder you choose is synced by a cloud service, that service&rsquo;s app will sync the locked files, under its own terms. The service gets the locked files, not the password.</li>
+        <li><strong>Turning it off</strong> makes Sanctuary forget the password and the folder. Backups already saved stay where they are until you delete them.</li>
+        <li><strong>Deleted entries.</strong> An entry you delete is left out of later backups, but stays inside any backup made before you deleted it, until that backup is replaced or you delete it.</li>
+      </ul>
+    </li>
+    <li><strong>PDFs and quote cards.</strong> A plain PDF, a Keepsake and a printed entry are made through Android&rsquo;s print dialog, and a quote card is a picture saved where you choose. None of these is encrypted, so anyone who has the file can read it. If you send pages to a printer instead of saving a PDF, your printer&rsquo;s print service handles them, under its own terms.</li>
+    <li>Uninstalling the app removes its local data from your device. Backups, PDFs and quote cards you saved to a folder are yours and stay there until you delete them.</li>
+  </ul>
+
+  <hr>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If this policy changes, we will update the &ldquo;Last updated&rdquo; date above and post the revised policy at the same public URL. Material changes will be reflected in the app listing.</p>
+
+  <hr>
+
+  <h2>10. Contact</h2>
+  <p>Questions about privacy in Sanctuary: <strong><a href="mailto:legacybusiness25@gmail.com">legacybusiness25@gmail.com</a></strong>.</p>
+  <p>You can also use <strong>Send feedback</strong> in the app&rsquo;s Settings. It opens your own email app with our address, a subject, and your app and Android versions filled in; it never adds your entries or any identifier of your device. Nothing is sent unless you send it yourself, from your email app. If you do, we receive your message and email address like any email, and use them only to reply to you.</p>
+  <p>If Sanctuary has stopped unexpectedly, <strong>Send a crash report</strong> appears in Settings &rsaquo; About &amp; help. It opens your own email app with our address and the report (see &sect;3) filled in, so you can read all of it first. Nothing is sent unless you send it yourself. Once your email app has the report, Sanctuary deletes its own copy, so if you decide not to send it, it&rsquo;s gone. A report older than 30 days is deleted the next time you open that page. If you do send one, we receive the report and your email address like any email, and use them only to fix the problem and reply to you.</p>
+  <p>Sanctuary also has a <a href="https://www.facebook.com/sanctuaryprivatejournal">Facebook Page</a> and an <a href="https://www.instagram.com/sanctuaryprivatejournal/">Instagram account</a>, linked from our website. The app has no connection to them and shares nothing with them. If you follow, comment on or message these accounts, that happens on Facebook or Instagram under Meta&rsquo;s own privacy policy, and we see only what those services show any account owner, such as your public profile name and what you write to us. Our website has no analytics or trackers, so following a link to these accounts tells us nothing about you.</p>
+
+  </main>
+
+  <footer>
+    <div>Sanctuary — a private, on-device journaling app for Android.</div>
+    <div>Legacy Digital Labs is a brand of <strong>Legacy Business Investments LLC</strong>, a Minnesota limited liability company.</div>
+    <div>2897 N. Druid Hills Rd., STE 155-76026, Atlanta, GA 30329, USA · <a href="mailto:legacybusiness25@gmail.com">legacybusiness25@gmail.com</a></div>
+    <div>© 2026 Legacy Business Investments LLC</div>
+    <div class="follow">
+      <span>Follow Sanctuary</span>
+      <a class="social" href="https://www.facebook.com/sanctuaryprivatejournal" aria-label="Sanctuary on Facebook">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="11" fill="currentColor"/>
+          <path d="M13.4 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.3-1.4 1.4-1.4h1.5V5.6c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2H8.1V14h2.4v7z" style="fill: var(--bg)"/>
+        </svg>
+      </a>
+      <a class="social" href="https://www.instagram.com/sanctuaryprivatejournal/" aria-label="Sanctuary on Instagram">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+</div>
+</body>
+</html>

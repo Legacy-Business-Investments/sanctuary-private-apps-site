@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to verify Sanctuary's privacy · Legacy Digital Labs</title>
+<meta name="description" content="Check Sanctuary's offline privacy yourself in Android app permissions and Google Play's Data safety section. Plain facts, encryption details, and honest limits.">
+<link rel="canonical" href="https://sanctuary-private-apps.com/sanctuary/verify/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Legacy Digital Labs">
+<meta property="og:title" content="How to verify Sanctuary's privacy · Legacy Digital Labs">
+<meta property="og:description" content="Check Sanctuary's offline privacy yourself in Android app permissions and Google Play's Data safety section. Plain facts, encryption details, and honest limits.">
+<meta property="og:url" content="https://sanctuary-private-apps.com/sanctuary/verify/">
+<meta property="og:image" content="https://sanctuary-private-apps.com/assets/share-sanctuary.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Sanctuary logo, a seedling above a horizon. A private, offline journal for Android">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icon-192.png">
+<link rel="stylesheet" href="../../assets/style.css?v=5">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../">
+      <strong>Legacy Digital Labs</strong>
+      <span>Legacy Business Investments LLC</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../../">Home</a>
+      <a href="../">Sanctuary</a>
+      <a href="../whats-new/">What's new</a>
+      <a href="./" aria-current="page">Verify</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../../contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <h1>How to verify Sanctuary's privacy</h1>
+        <p class="lede">Most private journal apps ask you to trust a promise. Sanctuary is built so you can check the main claim yourself on your own phone.</p>
+        <div class="actions">
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.sanctuary.myapp">Get it on Google Play</a>
+          <a class="button secondary" href="../privacy/">Privacy policy</a>
+        </div>
+        <p class="muted">For Android 11 or newer. <a href="../">Back to Sanctuary</a></p>
+      </div>
+      <img class="hero-icon" src="../../assets/icon-512.png" alt="Sanctuary app icon" width="512" height="512">
+    </section>
+
+    <div class="promise">Sanctuary doesn't request Android's internet permission. Without it, Android will not allow the app to open a network connection.</div>
+
+    <section class="feature">
+      <div>
+        <h2>1. Check permissions on your phone</h2>
+        <p>You can check this yourself in under a minute after installing:</p>
+        <ol class="features">
+          <li>Open Android <strong>Settings</strong>.</li>
+          <li>Go to <strong>Apps › Sanctuary › Permissions</strong>. This first screen doesn't show internet access for any app, so keep going.</li>
+          <li>Open the <strong>⋮</strong> menu at the top and tap <strong>All permissions</strong>.</li>
+          <li>Under <strong>Other app capabilities</strong>, look for <strong>have full network access</strong>. That is Android's internet permission, and Sanctuary's list doesn't have it. Open the same list for your web browser to see the difference.</li>
+          <li>You will see <strong>view network connections</strong>. It only lets an app see whether the phone is connected. It can't send or receive anything.</li>
+          <li>Optional permissions—such as <strong>Notifications</strong> (for reminders you schedule) and <strong>Microphone</strong> (only if you choose voice dictation)—stay off unless you turn them on.</li>
+        </ol>
+        <p class="muted">Menu names can differ a little between phone makers.</p>
+        <p class="muted">While <strong>App Lock</strong> is on, Sanctuary also blocks screenshots and hides its preview in recent apps.</p>
+      </div>
+      <img src="../../assets/shots/privacy.webp" alt="Sanctuary's Privacy and lock settings showing App Lock, Hide in recent apps, and Private keyboard switches" width="560" height="1126" loading="lazy">
+    </section>
+
+    <h2>2. Check Google Play before you install</h2>
+    <p>You don't even have to install Sanctuary first to inspect what it asks for:</p>
+    <ol class="features">
+      <li>Open Sanctuary's listing on Google Play.</li>
+      <li>Scroll to <strong>Data safety</strong> to confirm that no data is collected or shared with third parties by the app.</li>
+      <li>Open <strong>About this app › App permissions</strong> to confirm the app doesn't request full network access.</li>
+    </ol>
+    <p class="muted">In our build, the merged release manifest explicitly removes <code>android.permission.INTERNET</code> so no transitive library can re-add it silently, and an automated manifest check runs on release builds.</p>
+
+    <h2>3. What is encrypted on your phone</h2>
+    <p>Everything you write and attach stays in private app storage on your device:</p>
+    <div class="compare">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Item</th>
+            <th scope="col">How it is stored</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Entries &amp; journals</strong></td>
+            <td>Stored in a local <strong>SQLCipher</strong>-encrypted database. The passphrase is generated once and wrapped by an <strong>Android Keystore</strong> key.</td>
+          </tr>
+          <tr>
+            <td><strong>Photos</strong></td>
+            <td>Saved in private app storage and encrypted with <strong>AES-256-GCM</strong> using their own key, with no disk cache.</td>
+          </tr>
+          <tr>
+            <td><strong>Android auto-backup</strong></td>
+            <td>Disabled (<code>allowBackup="false"</code>) and excluded from cloud backup and device-to-device transfer. Android does not silently copy your journal to Google Drive.</td>
+          </tr>
+          <tr>
+            <td><strong>Crash log</strong></td>
+            <td>Kept locally on your phone with no entry text. It leaves your phone only if you choose to attach and email it yourself.</td>
+          </tr>
+          <tr>
+            <td><strong>Accounts &amp; trackers</strong></td>
+            <td>None. There is no sign-up, no analytics SDK, no advertising SDK, and no cloud server.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>The honest edges</h2>
+    <p>Privacy claims should name their boundaries plainly. Here is what Sanctuary does <em>not</em> control:</p>
+    <ul class="features">
+      <li><strong>Google Play:</strong> Installing the app, checking for updates, and buying the optional one-time Pro upgrade go through Google Play. Play sees the purchase, not your journal content.</li>
+      <li><strong>Gemini Nano (optional on-device AI):</strong> On supported phones, features like Clean Up Text and one-line recaps run locally through Android's system-managed Gemini Nano component. Google Play services provisions and updates that model outside Sanctuary; Sanctuary never sends your writing anywhere. One switch in <strong>Settings › On-device features</strong> turns them all off.</li>
+      <li><strong>Exports and backups:</strong> You control where exported files go. A plain zip backup or plain PDF is <strong>not</strong> encrypted; a password backup is encrypted with AES-256-GCM. If you save a backup into a cloud-synced folder, that cloud app uploads it because you put it there.</li>
+      <li><strong>Your keyboard and home-screen widgets:</strong> Your Android keyboard is a separate app that may learn or sync words; Sanctuary's <strong>Private keyboard</strong> switch asks it not to learn (though some keyboards turn off dictation when that is on). Home-screen widgets hide entry text while App Lock is on.</li>
+    </ul>
+
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Can Legacy Digital Labs read my journal?</summary>
+        <p>No. We have no servers that receive your entries and no internet permission in the app to send them. The only thing we ever receive is an email you choose to send us.</p>
+      </details>
+      <details>
+        <summary>Has Sanctuary been independently audited?</summary>
+        <p>No—we don't claim an independent third-party audit. What we offer instead is behavior you can check directly on your own phone in Android permissions and Google Play's Data safety section.</p>
+      </details>
+      <details>
+        <summary>How do I move my journal to a new phone?</summary>
+        <p>Export a backup from <strong>Settings › Journals &amp; backups</strong> (add a password to encrypt it), copy the file to your new phone, and choose <strong>Restore a backup</strong> there. Android does not copy the journal over automatically.</p>
+      </details>
+      <details>
+        <summary>What if I lose my phone without a backup?</summary>
+        <p>Because there is no cloud account and Android auto-backup is off, entries cannot be recovered unless you exported a backup beforehand.</p>
+      </details>
+    </div>
+
+    <section class="actions">
+      <a class="button" href="https://play.google.com/store/apps/details?id=com.sanctuary.myapp">Get it on Google Play</a>
+      <a class="button secondary" href="../privacy/">Read the full privacy policy</a>
+      <a class="button secondary" href="../">Back to Sanctuary</a>
+    </section>
+
+    <h2>Support</h2>
+    <p>Questions about how Sanctuary stores your writing? Email <a href="mailto:legacybusiness25@gmail.com">legacybusiness25@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>Legacy Digital Labs is a brand of <strong>Legacy Business Investments LLC</strong>, a Minnesota limited liability company.</div>
+    <div>2897 N. Druid Hills Rd., STE 155-76026, Atlanta, GA 30329, USA · <a href="mailto:legacybusiness25@gmail.com">legacybusiness25@gmail.com</a></div>
+    <div>© 2026 Legacy Business Investments LLC · <a href="../privacy/">Sanctuary privacy policy</a></div>
+    <div class="follow">
+      <span>Follow Sanctuary</span>
+      <a class="social" href="https://www.facebook.com/sanctuaryprivatejournal" aria-label="Sanctuary on Facebook">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="11" fill="currentColor"/>
+          <path d="M13.4 21v-7h2.4l.4-2.8h-2.8V9.4c0-.8.3-1.4 1.4-1.4h1.5V5.6c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2H8.1V14h2.4v7z" style="fill: var(--bg)"/>
+        </svg>
+      </a>
+      <a class="social" href="https://www.instagram.com/sanctuaryprivatejournal/" aria-label="Sanctuary on Instagram">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
