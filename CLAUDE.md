@@ -1,6 +1,6 @@
 # CLAUDE.md — Legacy Digital Labs website
 
-The one public site for Legacy Business Investments LLC / Legacy Digital Labs. Static HTML/CSS on GitHub Pages at https://legacy-business-investments.com (repo: Legacy-Business-Investments/legacy-business-investments-site). Read `../CLAUDE.md` first.
+The one public site for Legacy Business Investments LLC / Legacy Digital Labs. Static HTML/CSS on GitHub Pages at https://sanctuary-private-apps.com (repo: Legacy-Business-Investments/sanctuary-private-apps-site). Read `../CLAUDE.md` first.
 
 Site name: **Legacy Digital Labs**, landing spot for three independent businesses. The redesign brief (decisions, page content, prices, build order) is in the workspace at `business-docs/website-redesign/brief.md`; read it before changing the site.
 
@@ -26,6 +26,6 @@ Each business gets its own privacy page so one policy never has to cover differe
 - Look and tokens: **Tile C** (owner, 2026-12-21), per `../business-docs/brand/sanctuary-design-system.md` and the `site-design-system` skill. Plain CSS, no component library. Every page uses it since 2026-12-22. After changing `assets/style.css`, raise the `?v=` number on its link in every page, or returning visitors keep the old one.
 - **Redesign sequencing (set aside by the owner 2026-12-22 for the Tile C update):** the purchase path for the first PDF Foundry product comes first; no redesign-only release. Build order is in the brief.
 - Footer legal line and address are in `index.html`; change them in every page together (no templating yet).
-- `CNAME` must stay `legacy-business-investments.com`. DNS lives at Unstoppable Domains; the Search Console TXT on `@` must stay.
+- `CNAME` must stay `sanctuary-private-apps.com`. DNS lives at Unstoppable Domains; the Search Console TXT on `@` must stay.
 - Build tooling: prefer none. If PDF Foundry's generator (`pdf-foundry/storefront`) is merged in, its `dist/` output is what ships; never hand-edit generated files.
 - Payments: Stripe. Kit: Payment Links first (manual delivery), then a Vercel function (separate Vercel project) for webhooks and expiring links. Consulting: quote, then Stripe invoice, no cart. See `stripe-delivery` skill. The site never holds a secret key.
