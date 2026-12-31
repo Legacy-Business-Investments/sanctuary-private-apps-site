@@ -94,6 +94,9 @@ main p, ul.features { max-width: 44rem; }
 /* A feature beside its screenshot; on phones the picture follows the words. */
 .feature { display: grid; grid-template-columns: 1fr; gap: 1.5rem; padding: 2.5rem 0; border-top: 1px solid var(--border); }
 .feature h2 { margin-top: 0; }
+/* The page shows the app in the opposite look, so a picture stands out: light on the dark page, dark on the light one. */
+.feature picture { display: contents; }
+.feature source { display: none; }
 .feature img { width: 15rem; border-radius: var(--card); border: 1px solid var(--outline); justify-self: center; }
 @media (min-width: 760px) {
   .feature { grid-template-columns: 1fr 17rem; gap: 3rem; align-items: center; }
