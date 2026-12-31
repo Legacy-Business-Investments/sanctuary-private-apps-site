@@ -48,7 +48,7 @@
   <main id="main" tabindex="-1">
   <header>
     <h1>Privacy Policy — Sanctuary: Private Journal</h1>
-    <p class="dates"><strong>Effective date:</strong> 20 August 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 21 December 2026</p>
+    <p class="dates"><strong>Effective date:</strong> 20 August 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 31 December 2026</p>
     <p class="lede">Sanctuary is a private, on-device journaling app for Android. This policy explains what Sanctuary does and does not do with your information.</p>
     <div class="promise">The short version: <strong>your journal stays on your phone.</strong> Sanctuary has no servers, no account, and no ability to send your entries anywhere.</div>
   </header>
@@ -72,8 +72,8 @@
   <h2>3. What you create stays on your device</h2>
   <p>Everything you put into Sanctuary is stored <strong>locally in the app&rsquo;s private storage</strong> on your device:</p>
   <ul>
-    <li><strong>Journal entries</strong> (text, moods, tags, dates, and any doodle you draw) are stored in a local database that is <strong>encrypted at rest</strong> using SQLCipher. The database key is kept in an encrypted settings file whose own key is held in Android&rsquo;s hardware-backed Keystore.</li>
-    <li><strong>Journals, covers, chapters, plans, and stickers</strong>: each journal&rsquo;s name, type, page template, cover color, icon and subtitle, a cover photo or doodle if you add one, the chapters you name and any recap you keep, Planner to-dos/events/notes, your custom stickers (&ldquo;My stickers&rdquo;), and the look and contents you save for a Keepsake. They are kept in the same encrypted database.</li>
+    <li><strong>Journal entries</strong> (titles, text, moods, tags, dates, and any doodle you draw) are stored in a local database that is <strong>encrypted at rest</strong> using SQLCipher. The database key is kept in an encrypted settings file whose own key is held in Android&rsquo;s hardware-backed Keystore.</li>
+    <li><strong>Journals, covers, chapters, plans, and stickers</strong>: each journal&rsquo;s name, type, page template, cover color, icon and subtitle, a cover photo or doodle if you add one, the chapters you name and any recap you keep, Planner to-dos/events/notes, your custom stickers (&ldquo;My stickers&rdquo;), any templates you make, and the look and contents you save for a Keepsake. They are kept in the same encrypted database.</li>
     <li><strong>Photos</strong> you attach to an entry (including any original kept before an in-app photo edit) are copied into the app&rsquo;s private storage, <strong>encrypted at rest</strong> (AES-256-GCM), and are not shared with other apps. The photo key is separate from the database key and is kept the same way.</li>
     <li><strong>Settings</strong> (theme, font, app-lock configuration, and similar preferences) are stored locally, in the same encrypted settings file. If <strong>Recent searches</strong> is on, your last 5 searches are kept there too; they are never part of a backup, and turning Recent searches off deletes them. If you turn on Automatic backup, its password and the folder you chose are kept there too (see &sect;8). Each journal&rsquo;s garden totals (the most words and glimmers it has held, so its garden never shrinks) are kept there as well, and are removed when you delete that journal.</li>
     <li><strong>Crash log.</strong> If Sanctuary stops unexpectedly, it writes a short report to a file in its private storage. This one file is not encrypted, because it has to work even when the database doesn&rsquo;t, so it holds only technical details: the time of the crash, where in Sanctuary&rsquo;s code it happened (class and method names and line numbers), the type of error, your app and Android versions, and your phone&rsquo;s maker and model. It holds none of your entries or photos, and it leaves out error messages, because a message can quote the data that caused it. It stays on your phone unless you choose to send it (see &sect;10).</li>
@@ -157,8 +157,9 @@
         <li><strong>Deleted entries.</strong> An entry you delete is left out of later backups, but stays inside any backup made before you deleted it, until that backup is replaced or you delete it.</li>
       </ul>
     </li>
+    <li><strong>eBook and Word files</strong> (a Pro feature, from version 2.1.0). Sanctuary makes these on your phone and saves them where you choose. They hold the same entries and photos as the journal&rsquo;s Keepsake. Letters that are still sealed are left out, and so are your photos&rsquo; location and camera details. These files are not encrypted, so anyone who has one can read it. If you save one in a folder that a cloud service syncs, that service gets a copy it can read.</li>
     <li><strong>PDFs and quote cards.</strong> A plain PDF, a Keepsake and a printed entry are made through Android&rsquo;s print dialog, and a quote card is a picture saved where you choose. None of these is encrypted, so anyone who has the file can read it. If you send pages to a printer instead of saving a PDF, your printer&rsquo;s print service handles them, under its own terms.</li>
-    <li>Uninstalling the app removes its local data from your device. Backups, PDFs and quote cards you saved to a folder are yours and stay there until you delete them.</li>
+    <li>Uninstalling the app removes its local data from your device. Backups, eBook and Word files, PDFs and quote cards you saved to a folder are yours and stay there until you delete them.</li>
   </ul>
 
   <hr>
