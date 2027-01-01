@@ -48,7 +48,7 @@
   <main id="main" tabindex="-1">
   <header>
     <h1>Privacy Policy — Sanctuary: Private Cookbook</h1>
-    <p class="dates"><strong>Effective date:</strong> 26 December 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 26 December 2026</p>
+    <p class="dates"><strong>Effective date:</strong> 26 December 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 1 January 2027</p>
     <p class="lede">Sanctuary: Private Cookbook is a local-first, private-by-design Android recipe and cookbook app. This policy explains what the app does and does not do with your information.</p>
     <div class="promise">The short version: <strong>your recipes stay on your phone.</strong> No accounts, no cloud sync, no trackers, and no ads.</div>
   </header>
@@ -108,6 +108,14 @@
         <tr>
           <td><strong>Internet &amp; Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
           <td>Included solely for optional on-device Google ML Kit Digital Ink handwriting model downloads (when you use Handwriting / Stylus entry) and Google Play Billing. The app never uses network access to upload your recipes, photos, grocery lists, or allergy profile.</td>
+        </tr>
+        <tr>
+          <td><strong>Vibration</strong> (<code>VIBRATE</code>)</td>
+          <td>Lets Cook Mode vibrate your phone when a cooking timer finishes.</td>
+        </tr>
+        <tr>
+          <td><strong>Background tasks</strong> (<code>WAKE_LOCK</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>FOREGROUND_SERVICE</code>)</td>
+          <td>These three are added by a standard Android background-task library (WorkManager) that comes bundled with the app&rsquo;s components. The app&rsquo;s own features do not schedule reminders, notifications, or background work, and these permissions give no access to your recipes, photos, or other personal information.</td>
         </tr>
       </tbody>
     </table>
