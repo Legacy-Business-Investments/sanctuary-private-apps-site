@@ -59,10 +59,10 @@
   <hr>
 
   <h2>2. The core promise: no data collection, no cloud sync</h2>
-  <p>Sanctuary: Private Cookbook does <strong>not</strong> collect, transmit to us, sell, or share your personal information or recipe content. Specifically:</p>
+  <p>Sanctuary: Private Cookbook does <strong>not</strong> collect, sell or share your personal information or recipe content, and we run no servers that receive it. One component from Google, described below, sends Google technical information about how it runs. Specifically:</p>
   <ul>
     <li><strong>No account and no sign-in.</strong> You never create an account or give us your name, email, or phone number to use the app.</li>
-    <li><strong>No analytics, no trackers, no advertising.</strong> The app contains no analytics SDK, no crash-reporting SDK, no advertising SDK, and no third-party tracking of any kind.</li>
+    <li><strong>No advertising, and no analytics of our own.</strong> We add no advertising, analytics or crash-reporting service. Google&rsquo;s ML Kit, which reads handwriting and QR codes, sends Google some technical information (see &sect;5).</li>
     <li><strong>No cloud sync or servers.</strong> We do not operate a backend database for your recipes. Your recipes, cookbooks, photos, grocery lists, and preferences never get uploaded to us.</li>
   </ul>
   <p>The only thing we ever receive is an email you choose to send yourself, from your own email app (see &sect;10).</p>
@@ -107,7 +107,7 @@
         </tr>
         <tr>
           <td><strong>Internet &amp; Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td>
-          <td>Included solely for optional on-device Google ML Kit Digital Ink handwriting model downloads (when you use Handwriting / Stylus entry) and Google Play Billing. The app never uses network access to upload your recipes, photos, grocery lists, or allergy profile.</td>
+          <td>Used to download the handwriting model the first time, for Google Play purchases, and by Google&rsquo;s ML Kit to send the technical information described in &sect;5. Your recipes, photos, grocery lists and allergy profile are never uploaded.</td>
         </tr>
         <tr>
           <td><strong>Vibration</strong> (<code>VIBRATE</code>)</td>
@@ -127,6 +127,7 @@
   <h2>5. On-device handwriting &amp; voice recognition</h2>
   <p>When you explicitly choose <strong>Voice Dictation</strong> or <strong>Handwriting / Stylus</strong> to enter a recipe, recognition runs on your device using Android&rsquo;s speech recognizer or Google ML Kit Digital Ink Recognition. Your spoken words and ink strokes are converted locally into a draft recipe form for you to review before saving.</p>
   <p><strong>An honest note about system components:</strong> the speech recognition engine and the first-time Digital Ink handwriting model are provisioned and updated by Android / Google Play services, not by Sanctuary: Private Cookbook. That system-level provisioning is governed by <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a>. Sanctuary: Private Cookbook itself never transmits your recipes, recordings, or handwriting anywhere.</p>
+  <p><strong>What ML Kit sends to Google.</strong> When the app reads handwriting or a QR code, Google&rsquo;s ML Kit may send Google: your device&rsquo;s make, model and Android version; the app&rsquo;s name and version; an identifier for this installation; how long tasks took, settings used (including the handwriting language), events and error codes. Google says it uses this to diagnose problems and measure usage, encrypts it in transit and does not pass it to third parties. Google&rsquo;s list of what is collected does not include your recipes, your handwriting, camera images or the text that was read.</p>
 
   <hr>
 
